@@ -14,7 +14,7 @@
 
 ![装机实拍](photos/desk.jpg)
 
-![外壳细节](photos/detail.jpg)
+![外壳细节](photos/case-detail.jpg)
 
 ## 非商业分享
 
